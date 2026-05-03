@@ -1,0 +1,1 @@
+ALTER TABLE "register_app" DROP CONSTRAINT "register_app_email_unique";
